@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T11:48:04.643563605Z",
-  "collected_at": "2026-11-28T11:47:59.327756748Z",
+  "generated_at": "2026-11-29T11:58:07.330462716Z",
+  "collected_at": "2026-11-29T11:58:02.210116543Z",
   "login": "Banes-dev",
   "totals": {
     "repos": 37,
@@ -383,14 +383,14 @@
     },
     {
       "channel": "clones",
-      "count": 515,
+      "count": 554,
       "window": "last_14_days",
       "reliability": "observed",
       "note": "summed across repositories; unique visitors are not summed"
     },
     {
       "channel": "clones",
-      "count": 624,
+      "count": 663,
       "window": "since:2026-10-23",
       "reliability": "observed"
     },
@@ -521,14 +521,10 @@
         },
         {
           "start": "2026-11-23",
-          "count": 126
+          "count": 165
         }
       ],
       "days": [
-        {
-          "day": "2026-11-01",
-          "count": 0
-        },
         {
           "day": "2026-11-02",
           "count": 0
@@ -635,6 +631,10 @@
         },
         {
           "day": "2026-11-28",
+          "count": 39
+        },
+        {
+          "day": "2026-11-29",
           "count": 0
         }
       ]
@@ -749,10 +749,6 @@
       ],
       "days": [
         {
-          "day": "2026-11-01",
-          "count": 0
-        },
-        {
           "day": "2026-11-02",
           "count": 0
         },
@@ -858,6 +854,10 @@
         },
         {
           "day": "2026-11-28",
+          "count": 0
+        },
+        {
+          "day": "2026-11-29",
           "count": 0
         }
       ]

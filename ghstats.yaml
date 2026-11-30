@@ -12,7 +12,7 @@ languages:
   mode: adjusted
   weights:
     C: 0.25
-    Lua: 0.40
+    Lua: 0.10
   exclude: []
   hide:
     - Objective-C

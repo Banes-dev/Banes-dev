@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T10:36:06.590175274Z",
-  "collected_at": "2026-12-25T10:35:57.674046509Z",
+  "generated_at": "2026-12-26T10:01:53.694010056Z",
+  "collected_at": "2026-12-26T10:01:45.437463489Z",
   "login": "Banes-dev",
   "totals": {
     "repos": 40,
@@ -383,27 +383,27 @@
     },
     {
       "channel": "clones",
-      "count": 456,
+      "count": 436,
       "window": "last_14_days",
       "reliability": "observed",
       "note": "summed across repositories; unique visitors are not summed"
     },
     {
       "channel": "clones",
-      "count": 1482,
+      "count": 1504,
       "window": "since:2026-10-23",
       "reliability": "observed"
     },
     {
       "channel": "views",
-      "count": 98,
+      "count": 99,
       "window": "last_14_days",
       "reliability": "observed",
       "note": "summed across repositories; unique visitors are not summed"
     },
     {
       "channel": "views",
-      "count": 181,
+      "count": 182,
       "window": "since:2026-10-23",
       "reliability": "observed"
     },
@@ -521,14 +521,10 @@
         },
         {
           "start": "2026-12-21",
-          "count": 185
+          "count": 207
         }
       ],
       "days": [
-        {
-          "day": "2026-11-28",
-          "count": 39
-        },
         {
           "day": "2026-11-29",
           "count": 7
@@ -635,6 +631,10 @@
         },
         {
           "day": "2026-12-25",
+          "count": 22
+        },
+        {
+          "day": "2026-12-26",
           "count": 0
         }
       ]
@@ -744,14 +744,10 @@
         },
         {
           "start": "2026-12-21",
-          "count": 72
+          "count": 73
         }
       ],
       "days": [
-        {
-          "day": "2026-11-28",
-          "count": 0
-        },
         {
           "day": "2026-11-29",
           "count": 0
@@ -858,6 +854,10 @@
         },
         {
           "day": "2026-12-25",
+          "count": 1
+        },
+        {
+          "day": "2026-12-26",
           "count": 0
         }
       ]

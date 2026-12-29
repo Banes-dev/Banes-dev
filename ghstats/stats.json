@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T11:33:22.354205764Z",
-  "collected_at": "2026-12-28T11:33:11.440750306Z",
+  "generated_at": "2026-12-29T11:00:18.478592061Z",
+  "collected_at": "2026-12-29T11:00:06.953292349Z",
   "login": "Banes-dev",
   "totals": {
     "repos": 40,
@@ -18,157 +18,157 @@
         "name": "C",
         "bytes": 22345932,
         "weighted": 22345932,
-        "share": 0.43756070424264426
+        "share": 0.43746033631612913
       },
       {
         "name": "Lua",
         "bytes": 22272613,
         "weighted": 22272613,
-        "share": 0.43612502846620466
+        "share": 0.43602498985582655
       },
       {
         "name": "C++",
         "bytes": 2599115,
         "weighted": 2599115,
-        "share": 0.05089385351247021
+        "share": 0.050882179451020255
       },
       {
         "name": "Objective-C",
         "bytes": 740318,
         "weighted": 740318,
-        "share": 0.01449633273042744
+        "share": 0.014493007553271178
       },
       {
         "name": "JavaScript",
         "bytes": 646442,
         "weighted": 646442,
-        "share": 0.012658125728299158
+        "share": 0.012655222200124442
       },
       {
         "name": "Shell",
         "bytes": 418824,
         "weighted": 418824,
-        "share": 0.00820108664045524
+        "share": 0.008199205470475184
       },
       {
         "name": "M4",
         "bytes": 320868,
         "weighted": 320868,
-        "share": 0.006282988243628808
+        "share": 0.006281547048164459
       },
       {
         "name": "CSS",
         "bytes": 274117,
         "weighted": 274117,
-        "share": 0.005367546431488332
+        "share": 0.005366315220594441
       },
       {
         "name": "CMake",
         "bytes": 273808,
         "weighted": 273808,
-        "share": 0.005361495833213398
+        "share": 0.0053602660102092265
       },
       {
         "name": "Java",
         "bytes": 206300,
         "weighted": 206300,
-        "share": 0.004039606550546091
+        "share": 0.004038679943267412
       },
       {
         "name": "C#",
         "bytes": 202786,
         "weighted": 202786,
-        "share": 0.003970798128739891
+        "share": 0.003969887304776662
       },
       {
         "name": "Perl",
         "bytes": 154248,
         "weighted": 154248,
-        "share": 0.0030203646689705935
+        "share": 0.003019671855982122
       },
       {
         "name": "Python",
-        "bytes": 133569,
-        "weighted": 133569,
-        "share": 0.002615444533930639
+        "bytes": 145286,
+        "weighted": 145286,
+        "share": 0.00284422517807828
       },
       {
         "name": "HTML",
         "bytes": 122223,
         "weighted": 122223,
-        "share": 0.0023932759642626995
+        "share": 0.002392726993242719
       },
       {
         "name": "ShaderLab",
         "bytes": 80492,
         "weighted": 80492,
-        "share": 0.0015761318975596507
+        "share": 0.0015757703635166287
       },
       {
         "name": "Makefile",
         "bytes": 79762,
         "weighted": 79762,
-        "share": 0.001561837603900423
+        "share": 0.0015614793486907188
       },
       {
         "name": "Roff",
         "bytes": 53256,
         "weighted": 53256,
-        "share": 0.0010428176755011276
+        "share": 0.0010425784733817222
       },
       {
         "name": "TypeScript",
         "bytes": 50618,
         "weighted": 50618,
-        "share": 0.000991162406086001
+        "share": 0.0009909350526820643
       },
       {
         "name": "Assembly",
         "bytes": 36130,
         "weighted": 36130,
-        "share": 0.0007074696300108108
+        "share": 0.0007073073502193484
       },
       {
         "name": "HLSL",
         "bytes": 31044,
         "weighted": 31044,
-        "share": 0.0006078795237767952
+        "share": 0.0006077400880212968
       },
       {
         "name": "PowerShell",
         "bytes": 9755,
         "weighted": 9755,
-        "share": 0.00019101484198049985
+        "share": 0.00019097102688596027
       },
       {
         "name": "Dockerfile",
         "bytes": 7209,
         "weighted": 7209,
-        "share": 0.00014116104519091988
+        "share": 0.00014112866558901974
       },
       {
         "name": "Batchfile",
         "bytes": 3831,
         "weighted": 3831,
-        "share": 0.00007501566987465863
+        "share": 0.00007499846273706958
       },
       {
         "name": "Metal",
         "bytes": 3691,
         "weighted": 3691,
-        "share": 0.00007227429848795745
+        "share": 0.000072257720167717
       },
       {
         "name": "Rust",
         "bytes": 2037,
         "weighted": 2037,
-        "share": 0.00003988695367650212
+        "share": 0.00003987780438408007
       },
       {
         "name": "Swift",
         "bytes": 342,
         "weighted": 342,
-        "share": 0.00000669677867322716
+        "share": 0.000006695242562275593
       }
     ],
     "adjusted": [
@@ -176,157 +176,157 @@
         "name": "C",
         "bytes": 22345932,
         "weighted": 5586483,
-        "share": 0.39163458411487856
+        "share": 0.3913131563161669
       },
       {
         "name": "C++",
         "bytes": 2599115,
         "weighted": 2599115,
-        "share": 0.18220825555036013
+        "share": 0.1820587110492763
       },
       {
         "name": "Lua",
         "bytes": 22272613,
         "weighted": 2227261.3,
-        "share": 0.156139838417241
+        "share": 0.15601168915109007
       },
       {
         "name": "Objective-C",
         "bytes": 740318,
         "weighted": 740318,
-        "share": 0.05189922390218652
+        "share": 0.051856628447213046
       },
       {
         "name": "JavaScript",
         "bytes": 646442,
         "weighted": 646442,
-        "share": 0.04531814449706378
+        "share": 0.045280950357377905
       },
       {
         "name": "Shell",
         "bytes": 418824,
         "weighted": 418824,
-        "share": 0.029361221193607838
+        "share": 0.02933712344259569
       },
       {
         "name": "M4",
         "bytes": 320868,
         "weighted": 320868,
-        "share": 0.022494117629244168
+        "share": 0.022475655943257296
       },
       {
         "name": "CSS",
         "bytes": 274117,
         "weighted": 274117,
-        "share": 0.01921668736731467
+        "share": 0.019200915579608624
       },
       {
         "name": "CMake",
         "bytes": 273808,
         "weighted": 273808,
-        "share": 0.019195025243489806
+        "share": 0.019179271234624186
       },
       {
         "name": "Java",
         "bytes": 206300,
         "weighted": 206300,
-        "share": 0.014462447071422118
+        "share": 0.014450577250127716
       },
       {
         "name": "C#",
         "bytes": 202786,
         "weighted": 202786,
-        "share": 0.014216101753879813
+        "share": 0.01420443411655065
       },
       {
         "name": "Perl",
         "bytes": 154248,
         "weighted": 154248,
-        "share": 0.010813395714361216
+        "share": 0.01080452079339651
       },
       {
         "name": "Python",
-        "bytes": 133569,
-        "weighted": 133569,
-        "share": 0.00936371591314969
+        "bytes": 145286,
+        "weighted": 145286,
+        "share": 0.010176764742423924
       },
       {
         "name": "HTML",
         "bytes": 122223,
         "weighted": 122223,
-        "share": 0.008568316376201772
+        "share": 0.008561284068067668
       },
       {
         "name": "ShaderLab",
         "bytes": 80492,
         "weighted": 80492,
-        "share": 0.005642807996475565
+        "share": 0.005638176752386235
       },
       {
         "name": "Makefile",
         "bytes": 79762,
         "weighted": 79762,
-        "share": 0.0055916321052388316
+        "share": 0.005587042862940799
       },
       {
         "name": "Roff",
         "bytes": 53256,
         "weighted": 53256,
-        "share": 0.0037334565256212132
+        "share": 0.0037303923511042255
       },
       {
         "name": "TypeScript",
         "bytes": 50618,
         "weighted": 50618,
-        "share": 0.0035485222775629897
+        "share": 0.003545609884861681
       },
       {
         "name": "Assembly",
         "bytes": 36130,
         "weighted": 36130,
-        "share": 0.0025328560964153228
+        "share": 0.0025307772954295416
       },
       {
         "name": "HLSL",
         "bytes": 31044,
         "weighted": 31044,
-        "share": 0.002176307352812546
+        "share": 0.0021745211834850453
       },
       {
         "name": "PowerShell",
         "bytes": 9755,
         "weighted": 9755,
-        "share": 0.0006838641356360773
+        "share": 0.0006833028651235864
       },
       {
         "name": "Dockerfile",
         "bytes": 7209,
         "weighted": 7209,
-        "share": 0.0005053794519528941
+        "share": 0.0005049646698796447
       },
       {
         "name": "Batchfile",
         "bytes": 3831,
         "weighted": 3831,
-        "share": 0.0002685682730519541
+        "share": 0.0002683478499526868
       },
       {
         "name": "Metal",
         "bytes": 3691,
         "weighted": 3691,
-        "share": 0.000258753718568197
+        "share": 0.0002585413506069869
       },
       {
         "name": "Rust",
         "bytes": 2037,
         "weighted": 2037,
-        "share": 0.00014280176773866628
+        "share": 0.00014268456547993292
       },
       {
         "name": "Swift",
         "bytes": 342,
         "weighted": 342,
-        "share": 0.00002397555452460671
+        "share": 0.00002395587697306679
       }
     ],
     "display": [
@@ -334,37 +334,37 @@
         "name": "C",
         "bytes": 22345932,
         "weighted": 5586483,
-        "share": 0.39163458411487856
+        "share": 0.3913131563161669
       },
       {
         "name": "C++",
         "bytes": 2599115,
         "weighted": 2599115,
-        "share": 0.18220825555036013
+        "share": 0.1820587110492763
       },
       {
         "name": "Lua",
         "bytes": 22272613,
         "weighted": 2227261.3,
-        "share": 0.156139838417241
+        "share": 0.15601168915109007
       },
       {
         "name": "JavaScript",
         "bytes": 646442,
         "weighted": 646442,
-        "share": 0.04531814449706378
+        "share": 0.045280950357377905
       },
       {
         "name": "Shell",
         "bytes": 418824,
         "weighted": 418824,
-        "share": 0.029361221193607838
+        "share": 0.02933712344259569
       },
       {
         "name": "Other",
-        "bytes": 2786404,
-        "weighted": 2786404,
-        "share": 0.19533795622684866
+        "bytes": 2798121,
+        "weighted": 2798121,
+        "share": 0.19599836968349307
       }
     ],
     "multipliers": {
@@ -383,27 +383,27 @@
     },
     {
       "channel": "clones",
-      "count": 418,
+      "count": 438,
       "window": "last_14_days",
       "reliability": "observed",
       "note": "summed across repositories; unique visitors are not summed"
     },
     {
       "channel": "clones",
-      "count": 1551,
+      "count": 1585,
       "window": "since:2026-10-23",
       "reliability": "observed"
     },
     {
       "channel": "views",
-      "count": 98,
+      "count": 134,
       "window": "last_14_days",
       "reliability": "observed",
       "note": "summed across repositories; unique visitors are not summed"
     },
     {
       "channel": "views",
-      "count": 183,
+      "count": 219,
       "window": "since:2026-10-23",
       "reliability": "observed"
     },
@@ -521,14 +521,10 @@
         },
         {
           "start": "2026-12-28",
-          "count": 0
+          "count": 34
         }
       ],
       "days": [
-        {
-          "day": "2026-12-01",
-          "count": 24
-        },
         {
           "day": "2026-12-02",
           "count": 9
@@ -635,6 +631,10 @@
         },
         {
           "day": "2026-12-28",
+          "count": 34
+        },
+        {
+          "day": "2026-12-29",
           "count": 0
         }
       ]
@@ -744,14 +744,10 @@
         },
         {
           "start": "2026-12-28",
-          "count": 0
+          "count": 36
         }
       ],
       "days": [
-        {
-          "day": "2026-12-01",
-          "count": 3
-        },
         {
           "day": "2026-12-02",
           "count": 0
@@ -858,6 +854,10 @@
         },
         {
           "day": "2026-12-28",
+          "count": 36
+        },
+        {
+          "day": "2026-12-29",
           "count": 0
         }
       ]
